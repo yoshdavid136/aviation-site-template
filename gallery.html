@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | [Site Name]</title>
+  <meta name="description" content="[Page description]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lusitana:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="links.html">Links</a>
+        <a href="time-building.html">Time Building</a>
+        <a href="aircraft.html">Aircraft &amp; Rates</a>
+        <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+      </nav>
+
+      <a href="index.html" class="logo">
+        <span class="logo-name">[logo / site name]</span>
+        <span class="logo-tag">[Tagline]</span>
+      </a>
+
+      <a href="contact.html" class="btn btn-accent header-cta">Get in Touch</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner banner-sunset">
+      <div class="container">
+        <p class="eyebrow">[Eyebrow text]</p>
+        <h1>Gallery</h1>
+        <p>[Short page intro goes here.]</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-row">
+          <button class="chip active">All</button>
+          <button class="chip">Photos</button>
+          <button class="chip">Videos</button>
+        </div>
+        <!-- Each .gallery-item can hold an <img>, a <video controls>, or a YouTube <iframe> -->
+        <div class="gallery">
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Video</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Video</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+          <figure class="gallery-item"><div class="placeholder-img">Photo</div></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="about.html">About</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="links.html">Links</a>
+      <a href="time-building.html">Time Building</a>
+      <a href="aircraft.html">Aircraft &amp; Rates</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="footer-name">[Business Name]</p>
+    <p>[Address]</p>
+    <p>[Phone]</p>
+    <p class="copyright">Copyright &copy; <span id="year"></span> [Business Name] - All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
